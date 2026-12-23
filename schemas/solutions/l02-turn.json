@@ -1,0 +1,5 @@
+[
+  {"name": "forward", "args": {"steps": 2}},
+  {"name": "turn_left", "args": {"degrees": 90}},
+  {"name": "forward", "args": {"steps": 2}}
+]

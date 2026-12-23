@@ -1,0 +1,4 @@
+[
+  {"name": "forward", "args": {"steps": 2}},
+  {"name": "arm_up", "args": {}}
+]

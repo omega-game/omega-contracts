@@ -1,0 +1,18 @@
+{
+  "slug": "l05-arm",
+  "order_index": 5,
+  "title": "Руки",
+  "brief": "Дойди до маяка и подними руки — robot.arm_up().",
+  "step_limit": 12,
+  "win_arms_up": true,
+  "start": { "x": 0, "z": 0, "facing": 0 },
+  "checkpoint": { "x": 0, "z": 2 },
+  "obstacles": [],
+  "decorations": [{ "x": -2, "z": 1 }, { "x": 2, "z": 1 }],
+  "bounds": { "min_x": -3, "max_x": 3, "min_z": -1, "max_z": 4 },
+  "hints": [
+    "Сначала дойди до маяка, потом подними руки.",
+    "robot.arm_up() стоит один шаг."
+  ],
+  "starter_code": "# Дойди до маяка и подними руки.\nrobot.forward(2)\n"
+}

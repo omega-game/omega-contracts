@@ -1,0 +1,23 @@
+{
+  "slug": "l03-loop",
+  "order_index": 3,
+  "title": "Повтор",
+  "brief": "До маяка далеко. Повтори шаг циклом for, чтобы не писать одно и то же.",
+  "step_limit": 16,
+  "start": { "x": 0, "z": 0, "facing": 0 },
+  "checkpoint": { "x": 0, "z": 8 },
+  "obstacles": [],
+  "decorations": [
+    { "x": -2, "z": 1 },
+    { "x": 2, "z": 2 },
+    { "x": -2, "z": 4 },
+    { "x": 2, "z": 6 },
+    { "x": -2, "z": 7 }
+  ],
+  "bounds": { "min_x": -3, "max_x": 3, "min_z": -1, "max_z": 10 },
+  "hints": [
+    "for i in range(8): повторит тело цикла восемь раз.",
+    "Внутри цикла вызывай robot.forward(1)."
+  ],
+  "starter_code": "# Повтори шаг несколько раз — так короче.\nfor i in range(2):\n    robot.forward(1)\n"
+}

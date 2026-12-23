@@ -1,0 +1,17 @@
+{
+  "slug": "l01-forward",
+  "order_index": 1,
+  "title": "Шаг вперёд",
+  "brief": "Дойди по прямой до золотого маяка.",
+  "step_limit": 12,
+  "start": { "x": 0, "z": 0, "facing": 0 },
+  "checkpoint": { "x": 0, "z": 4 },
+  "obstacles": [],
+  "decorations": [{ "x": -2, "z": 1 }, { "x": 2, "z": 2 }, { "x": -2, "z": 3 }],
+  "bounds": { "min_x": -3, "max_x": 3, "min_z": -1, "max_z": 6 },
+  "hints": [
+    "Маяк прямо по курсу, четыре клетки.",
+    "robot.forward(4) — четыре шага сразу."
+  ],
+  "starter_code": "# Дойди до золотого маяка по прямой.\nrobot.forward(1)\n"
+}

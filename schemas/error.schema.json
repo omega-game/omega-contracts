@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "http://omega.local/schemas/error.schema.json",
+    "$id": "https://omega.local/schemas/error.schema.json",
     "title": "ApiErrorBody",
     "type": "object",
     "additionalProperties": false,
