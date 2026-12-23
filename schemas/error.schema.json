@@ -1,0 +1,24 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "http://omega.local/schemas/error.schema.json",
+    "title": "ApiErrorBody",
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["code", "message", "request_id"],
+    "properties": {
+        "code": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]{1,63}$"
+        },
+        "message": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+        },
+        "request_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+        }
+    }
+}
